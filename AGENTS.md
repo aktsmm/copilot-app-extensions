@@ -29,4 +29,4 @@
 
 ## ライセンス
 
-CC BY-NC-SA 4.0。取り込んだ外部データの権利は各作者に帰属する。
+既定は CC BY-NC-SA 4.0。`.github/extensions/copilot-fusion-live-monitor/` のコードと文書は、同フォルダの LICENSE に従い Apache License 2.0 とする。取り込んだ外部データの権利は各作者に帰属する。

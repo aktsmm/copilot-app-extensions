@@ -1,0 +1,21 @@
+{
+	"version": 1,
+	"initialization": "module",
+	"canvases": [
+		{
+			"id": "copilot-fusion-live-monitor",
+			"displayName": "Fusion Live Monitor",
+			"description": "Shows in real time which Copilot Fusion execution pattern and which model run each phase of the current session's turns.",
+			"actions": [
+				{
+					"name": "get_status",
+					"description": "Returns the current and recent Fusion turns (pattern, phases, models, status) tracked for this session."
+				},
+				{
+					"name": "clear_history",
+					"description": "Clears display history while preserving known active turns; a reload can restore session history."
+				}
+			]
+		}
+	]
+}

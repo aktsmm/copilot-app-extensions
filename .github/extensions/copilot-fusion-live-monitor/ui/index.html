@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fusion Live Monitor</title>
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<header>
+	<h1>Copilot Fusion Live Monitor</h1>
+	<div id="conn" class="conn" role="status" aria-live="polite">接続中…</div>
+</header>
+<main>
+	<div id="history-warning" class="warning" role="status" hidden></div>
+	<section aria-labelledby="now-h">
+		<h2 id="now-h">現在のターン</h2>
+		<div id="now"></div>
+	</section>
+	<section aria-labelledby="hist-h">
+		<h2 id="hist-h">履歴 <span id="hist-count" class="muted"></span></h2>
+		<div id="history"></div>
+	</section>
+</main>
+<script src="/app.js" type="module"></script>
+</body>
+</html>

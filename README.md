@@ -10,6 +10,7 @@
 | --- | --- | --- |
 | 🥷 **Agent Skills Ninja** | Agent Skills（SKILL.md）の検索・インストール・更新・管理。約 2,060 スキルを同梱し、説明は日本語対応（約 1,870 件）。種別（公式/コミュニティ）での絞り込み、キャンバス UI、VS Code 版との連携つき | [`.github/extensions/skill-ninja`](.github/extensions/skill-ninja/README.md) |
 | 🧩 **Agent Canvas Ninja** | Canvas 拡張と公式プラグイン（Azure / Microsoft など）の検索・リスクレビュー・インストール。レビュー ID に紐づく固定コミットのインストール、おすすめセットとマイセット、日本語 / English、テーマ 8 種 | [`.github/extensions/canvas-ninja`](.github/extensions/canvas-ninja/README.md) |
+| **Fusion Live Monitor** | Copilot Fusion の実行パターン、各フェーズのモデル・状態をセッションごとに表示 | [`.github/extensions/copilot-fusion-live-monitor`](.github/extensions/copilot-fusion-live-monitor/README.md) |
 
 ## インストール
 
@@ -40,7 +41,7 @@ https://github.com/aktsmm/copilot-app-extensions/tree/main/.github/extensions/<n
 
 - このリポジトリを開いたセッションでは、`.github/extensions/` 配下の拡張がインストールなしでそのまま読み込まれます。
 - `install_extension` には **1 ファイル 1,000,000 バイトまで**という上限があります。大きなデータを同梱する拡張は、この範囲に収めてください（Agent Skills Ninja のカタログは約 0.76MB、日本語訳は約 0.3MB で、いずれも別ファイル。`scripts/sync-catalog.mjs` と各拡張の `test/limits.test.mjs` が超過をチェックします）。
-- 動作確認済み: 現在の main の URL から、実際にインストールできることを検証しました。
+- 既存拡張のインストール検証状況と、新規拡張の未検証事項は各拡張の README を参照してください。
 
 > `install_extension` で URL を指定するには、リポジトリが公開されているか、GitHub へのアクセス権（private の場合）が必要です。
 
@@ -54,7 +55,7 @@ https://github.com/aktsmm/copilot-app-extensions/tree/main/.github/extensions/<n
     test/             node:test
     README.md         拡張ごとのドキュメント
 .github/workflows/    CI（全拡張のテスト、Canvas Ninja のカタログ同期）
-LICENSE               リポジトリ全体のライセンス
+LICENSE               リポジトリの既定ライセンス
 ```
 
 各拡張は**フォルダ単位で自己完結**させます（フォルダ URL だけでインストールできるように、他の拡張やルートのファイルへ依存しません）。
@@ -70,5 +71,8 @@ LICENSE               リポジトリ全体のライセンス
 
 ## ライセンス
 
-[CC BY-NC-SA 4.0](LICENSE)（表示・非営利・継承）。Copyright (c) 2025-2026 aktsmm。
+既定は [CC BY-NC-SA 4.0](LICENSE)（表示・非営利・継承）。Copyright (c) 2025-2026 aktsmm。
+
+例外として、[`copilot-fusion-live-monitor/`](.github/extensions/copilot-fusion-live-monitor/) のコードと文書は [Apache License 2.0](.github/extensions/copilot-fusion-live-monitor/LICENSE) で提供します。この例外は他の拡張に適用されません。
+
 各拡張が取り込む外部データ（カタログ内のスキル本体など）の権利は、それぞれの作者・リポジトリに帰属します。

@@ -1,6 +1,9 @@
 Copyright (c) 2025-2026 aktsmm
 
-This repository is licensed under CC BY-NC-SA 4.0. The full legal code follows.
+This repository is licensed under CC BY-NC-SA 4.0, except for the code and
+documentation in .github/extensions/copilot-fusion-live-monitor/, which are
+licensed under Apache License 2.0 (see that directory's LICENSE).
+The full CC BY-NC-SA 4.0 legal code follows.
 https://creativecommons.org/licenses/by-nc-sa/4.0/
 
 Attribution-NonCommercial-ShareAlike 4.0 International

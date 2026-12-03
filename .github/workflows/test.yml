@@ -9,6 +9,19 @@ permissions:
   contents: read
 
 jobs:
+  fusion-live-monitor:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: .github/extensions/copilot-fusion-live-monitor
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: node --check extension.mjs && node --check state.mjs && node --check server.mjs && node --check ui/app.js
+      - run: node --test test/*.test.mjs
+
   canvas-ninja:
     runs-on: ubuntu-latest
     defaults:
